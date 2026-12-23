@@ -61,3 +61,8 @@ An example service that requires the Hybrid-Bipartible pattern is Project Quay c
 | Status | Scale test | Configuration | Notes |
 | --- | --- | --- | --- |
 | TODO |  |  | |
+
+
+## Write up for SC26
+
+https://arxiv.org/abs/2611.21442
